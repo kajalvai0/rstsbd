@@ -1,5 +1,4 @@
 <!doctype html>
-
 <html lang="bn">
 <head>
   <meta charset="utf-8">
@@ -8,7 +7,7 @@
   <style>
     :root{--accent:#0b61a4;--accent-2:#ff8a00;--muted:#6b7280}
     *{box-sizing:border-box}
-    body{font-family:system-ui,-apple-system,Segoe UI,Roboto,'Noto Sans Bengali',"Helvetica Neue",Arial;line-height:1.5;margin:0;color:#111}
+    body{font-family:system-ui,-apple-system,Segoe UI,Roboto,'Noto Sans Bengali","Helvetica Neue",Arial;line-height:1.5;margin:0;color:#111;background:#f7fafc}
     header{background:linear-gradient(90deg,var(--accent),#134e6b);color:white;padding:36px 20px}
     .container{max-width:1000px;margin:0 auto;padding:24px}
     .brand{display:flex;align-items:center;gap:12px}
@@ -17,22 +16,25 @@
     .hero .lead{font-size:18px}
     .cta{margin-top:12px}
     .btn{background:var(--accent-2);color:#fff;padding:12px 18px;border-radius:8px;border:none;cursor:pointer;font-weight:600;text-decoration:none}
-    .phone{display:inline-block;margin-left:12px;background:#fff;color:var(--accent);padding:8px 12px;border-radius:8px}section.features{display:grid;grid-template-columns:repeat(2,1fr);gap:18px;margin-top:28px}
-.card{background:#fff;border-radius:10px;padding:16px;box-shadow:0 6px 20px rgba(2,6,23,0.06)}
-.card h3{margin:0 0 8px 0;font-size:16px;color:var(--accent)}
-.card ul{margin:0;padding-left:18px;color:var(--muted)}
-.features .big{grid-column:1 / -1;display:flex;gap:18px}
-
-footer{background:#042d3f;color:white;padding:18px 20px;margin-top:28px}
-.grid-3{display:grid;grid-template-columns:repeat(3,1fr);gap:12px}
-@media (max-width:800px){.features{grid-template-columns:1fr}.grid-3{grid-template-columns:1fr}}
-
-/* small badges */
-.badge{display:inline-block;background:#eef6ff;color:var(--accent);padding:6px 10px;border-radius:999px;font-size:13px;font-weight:600}
-.muted{color:var(--muted);font-size:14px}
-.contact-card{display:flex;flex-direction:column;gap:8px}
-.contact-card a{color:var(--accent-2);text-decoration:none;font-weight:700}
-
+    .phone{display:inline-block;margin-left:12px;background:#fff;color:var(--accent);padding:8px 12px;border-radius:8px}
+    section.features{display:grid;grid-template-columns:repeat(2,1fr);gap:18px;margin-top:12px}
+    .card{background:#fff;border-radius:10px;padding:16px;box-shadow:0 6px 20px rgba(2,6,23,0.06)}
+    .card h3{margin:0 0 8px 0;font-size:16px;color:var(--accent)}
+    .card ul{margin:0;padding-left:18px;color:var(--muted)}
+    .features .big{grid-column:1 / -1;display:flex;gap:18px}
+    footer{background:#042d3f;color:white;padding:18px 20px;margin-top:28px}
+    .grid-3{display:grid;grid-template-columns:repeat(3,1fr);gap:12px}
+    @media (max-width:800px){.features{grid-template-columns:1fr}.grid-3{grid-template-columns:1fr}.features .big{flex-direction:column}}
+    /* small badges */
+    .badge{display:inline-block;background:#eef6ff;color:var(--accent);padding:6px 10px;border-radius:999px;font-size:13px;font-weight:600}
+    .muted{color:var(--muted);font-size:14px}
+    .contact-card{display:flex;flex-direction:column;gap:8px}
+    .contact-card a{color:var(--accent-2);text-decoration:none;font-weight:700}
+    .clients-grid{display:grid;grid-template-columns:repeat(2,1fr);gap:12px}
+    @media (max-width:800px){.clients-grid{grid-template-columns:1fr}}
+    .client-line{display:flex;justify-content:space-between;align-items:center;gap:12px}
+    .client-info{font-size:14px;color:#0b394f}
+    .client-meta{font-size:13px;color:var(--muted)}
   </style>
 </head>
 <body>
@@ -44,21 +46,23 @@ footer{background:#042d3f;color:white;padding:18px 20px;margin-top:28px}
           <h1>আর এস টি এস বি ডি</h1>
           <div class="muted">মাদরাসা ও স্কুল ম্যানেজমেন্ট সফটওয়্যার</div>
         </div>
-      </div><div class="hero">
-    <div>
-      <p class="lead">আপনার প্রতিষ্ঠানকে করুন আধুনিক ও স্মার্ট — সব কিছু এক জায়গায়। ভর্তি, হাজিরা, ফি, পরীক্ষা, কর্মচারী, হিসাব—সবই একটি প্ল্যাটফর্মে।</p>
-      <div class="cta">
-        <a class="btn" href="tel:+88017555383039">যোগাযোগ করুন — ০১৭৫৫৩৮৩০৩৯</a>
-        <a class="phone" href="#contact">বদলগাছি, নওগাঁ</a>
+      </div>
+      <div class="hero">
+        <div>
+          <p class="lead">আপনার প্রতিষ্ঠানকে করুন আধুনিক ও স্মার্ট — সব কিছু এক জায়গায়। ভর্তি, হাজিরা, ফি, রেজাল্ট ও রিপোর্টিংসহ সম্পূর্ণ স্কুল ম্যানেজমেন্ট সিস্টেম।</p>
+          <div class="cta">
+            <a class="btn" href="tel:+88017555383039">যোগাযোগ করুন — ০১৭৫৫৩৮৩০৩৯</a>
+            <a class="phone" href="#contact">বদলগাছি, নওগাঁ</a>
+          </div>
+        </div>
       </div>
     </div>
-  </div>
-</div>
+  </header>
 
-  </header>  <main class="container">
+  <main class="container">
     <section style="margin-top:18px" class="card">
       <h2 style="margin:0 0 8px 0">মূল বৈশিষ্ট্যসমূহ</h2>
-      <p class="muted" style="margin:0 0 12px 0">পোস্টারের সমস্ত গুরুত্বপূর্ণ মডিউলগুলো এখানে ইন্টিগ্রেট করা হয়েছে।</p>
+      <p class="muted" style="margin:0 0 12px 0">পোস্টারের সমস্ত গুরুত্বপূর্ণ মডিউলগুলো এখানে ইন্টিগ্রেট করা আছে — ছাত্র-ছাত্রী, শিক্ষক, ফি, পরীক্ষা, হিসাব ও মোবাইল নোটিফিকেশন সহ।</p>
       <div class="features">
         <div class="card">
           <h3>শিক্ষার্থী ব্যবস্থাপনা</h3>
@@ -67,140 +71,345 @@ footer{background:#042d3f;color:white;padding:18px 20px;margin-top:28px}
             <li>এসএমএস ও Excel রিপোর্ট</li>
             <li>অভিভাবকভিত্তিক মডিউল</li>
           </ul>
-        </div><div class="card">
-      <h3>ফি ব্যবস্থাপনা</h3>
-      <ul>
-        <li>মাসিক ফি অটো জেনারেশন</li>
-        <li>আদায় ও রিপোর্ট (SMS/Excel)</li>
-        <li>বকেয়া ট্র্যাকিং</li>
-      </ul>
-    </div>
+        </div>
+        <div class="card">
+          <h3>ফি ব্যবস্থাপনা</h3>
+          <ul>
+            <li>মাসিক ফি অটো জেনারেশন</li>
+            <li>আদায় ও রিপোর্ট (SMS/Excel)</li>
+            <li>বকেয়া ট্র্যাকিং</li>
+          </ul>
+        </div>
 
-    <div class="card">
-      <h3>কর্মচারী ব্যবস্থাপনা</h3>
-      <ul>
-        <li>নিয়োগ, হাজিরা, বেতন হিসাব</li>
-        <li>ছুটি ও পারফরম্যান্স ট্র্যাকিং</li>
-        <li>স্টাফ-বেসড মডিউল</li>
-      </ul>
-    </div>
+        <div class="card">
+          <h3>কর্মচারী ব্যবস্থাপনা</h3>
+          <ul>
+            <li>নিয়োগ, হাজিরা, বেতন হিসাব</li>
+            <li>ছুটি ও পারফরম্যান্স ট্র্যাকিং</li>
+            <li>স্টাফ-বেসড মডিউল</li>
+          </ul>
+        </div>
 
-    <div class="card">
-      <h3>পরীক্ষা ও রেজাল্ট</h3>
-      <ul>
-        <li>পরীক্ষা তৈরি, রুটিন ও সিলেবাস</li>
-        <li>ফলাফল জেনারেশন ও বিশ্লেষণ</li>
-        <li>ফলাফল কার্ড প্রিন্টিং</li>
-      </ul>
-    </div>
+        <div class="card">
+          <h3>পরিক্ষা ও রেজাল্ট</h3>
+          <ul>
+            <li>পরীক্ষা তৈরি, রুটিন ও সিলেবাস</li>
+            <li>ফলাফল জেনারেশন ও বিশ্লেষণ</li>
+            <li>ফলাফল কার্ড প্রিন্টিং</li>
+          </ul>
+        </div>
 
-    <div class="card">
-      <h3>হিসাব-নিকাশ</h3>
-      <ul>
-        <li>আয়-ব্যয়, লাভ-ক্ষতি রিপোর্ট</li>
-        <li>ক্যাটাগরি অনুযায়ী হিসাব</li>
-      </ul>
-    </div>
+        <div class="card">
+          <h3>হিসাব-নিকাশ</h3>
+          <ul>
+            <li>আয়-ব্যয়, লাভ-ক্ষতি রিপোর্ট</li>
+            <li>ক্যাটাগরি অনুযায়ী হিসাব</li>
+          </ul>
+        </div>
 
-    <div class="card">
-      <h3>অনুদান ও বৃত্তি</h3>
-      <ul>
-        <li>অনুদান সংগ্রহ ও হিসাব</li>
-        <li>ক্যাটাগরি অনুযায়ী ট্র্যাকিং</li>
-      </ul>
-    </div>
+        <div class="card">
+          <h3>অনুদান ও বৃত্তি</h3>
+          <ul>
+            <li>অনুদান সংগ্রহ ও হিসাব</li>
+            <li>ক্যাটাগরি অনুযায়ী ট্র্যাকিং</li>
+          </ul>
+        </div>
 
-    <div class="card">
-      <h3>ক্লাস রুটিন ও হোমওয়ার্ক</h3>
-      <ul>
-        <li>ক্লাসভিত্তিক রুটিন</li>
-        <li>হোমওয়ার্ক ট্র্যাকিং</li>
-      </ul>
-    </div>
+        <div class="card">
+          <h3>ক্লাস রুটিন ও হোমওয়ার্ক</h3>
+          <ul>
+            <li>ক্লাসভিত্তিক রুটিন</li>
+            <li>হোমওয়ার্ক ট্র্যাকিং</li>
+          </ul>
+        </div>
 
-    <div class="card">
-      <h3>বুক/লাইব্রেরি ম্যানেজমেন্ট</h3>
-      <ul>
-        <li>বই এড, ক্রয়, স্টক</li>
-        <li>বিক্রয় ও বিশদ রিপোর্ট</li>
-      </ul>
-    </div>
+        <div class="card">
+          <h3>বুক/লাইব্রেরি ম্যানেজমেন্ট</h3>
+          <ul>
+            <li>বই এড, ক্রয়, স্টক</li>
+            <li>বিক্রয় ও বিশদ রিপোর্ট</li>
+          </ul>
+        </div>
 
-    <div class="card">
-      <h3>নোটিশ ও ক্লাস নোট</h3>
-      <ul>
-        <li>ক্লাসভিত্তিক নোটিশ</li>
-        <li>শিক্ষার্থী-নির্দিষ্ট নোটিফিকেশন</li>
-      </ul>
-    </div>
+        <div class="card">
+          <h3>নোটিশ ও ক্লাস নোট</h3>
+          <ul>
+            <li>ক্লাসভিত্তিক নোটিশ</li>
+            <li>শিক্ষার্থী-নির্দিষ্ট নোটিফিকেশন</li>
+          </ul>
+        </div>
 
-    <div class="card">
-      <h3>মোবাইল অ্যাপ সাপোর্ট</h3>
-      <ul>
-        <li>শিক্ষক, অভিভাবক ও শিক্ষার্থীর জন্য অ্যাপ</li>
-        <li>রিয়েল টাইম নোটিফিকেশন</li>
-      </ul>
-    </div>
+        <div class="card">
+          <h3>মোবাইল অ্যাপ সাপোর্ট</h3>
+          <ul>
+            <li>শিক্ষক, অভিভাবক ও শিক্ষার্থীর জন্য অ্যাপ</li>
+            <li>রিয়েল টাইম নোটিফিকেশন</li>
+          </ul>
+        </div>
 
-    <div class="card big">
-      <div style="flex:1">
-        <h3>কেন আর এস টি এস বি ডি?</h3>
-        <ul>
-          <li>বিশ্বস্ত সেবা ও লোকাল সাপোর্ট</li>
-          <li>সহজ ব্যবহারযোগ্য ইন্টারফেস</li>
-          <li>দ্রুত ও দক্ষ কাস্টমার সাপোর্ট</li>
-        </ul>
+        <div class="card big">
+          <div style="flex:1">
+            <h3>কেন আর এস টি এস বি ডি?</h3>
+            <ul>
+              <li>বিশ্বস্ত সেবা ও লোকাল সাপোর্ট</li>
+              <li>সহজ ব্যবহারযোগ্য ইন্টারফেস</li>
+              <li>দ্রুত ও দক্ষ কাস্টমার সাপোর্ট</li>
+            </ul>
+          </div>
+          <div style="width:320px" class="card">
+            <h3>দ্রুত যোগাযোগ</h3>
+            <div class="contact-card">
+              <div><strong>প্রতিষ্ঠান:</strong> আর এস টি এস বি ডি</div>
+              <div><strong>ঠিকানা:</strong> বদলগাছি, নওগাঁ</div>
+              <div><strong>মোবাইল:</strong> <a href="tel:+88017555383039">০১৭৫৫৩৮৩০৩৯</a></div>
+              <div><a class="btn" href="tel:+88017555383039">ফ্রি ডেমো চাও</a></div>
+            </div>
+          </div>
+        </div>
+
       </div>
-      <div style="width:320px" class="card">
-        <h3>দ্রুত যোগাযোগ</h3>
-        <div class="contact-card">
-          <div><strong>প্রতিষ্ঠান:</strong> আর এস টি এস বি ডি</div>
-          <div><strong>ঠিকানা:</strong> বদলগাছি, নওগাঁ</div>
-          <div><strong>মোবাইল:</strong> <a href="tel:+88017555383039">০১৭৫৫৩৮৩০৩৯</a></div>
-          <div><a class="btn" href="tel:+88017555383039">ফ্রি ডেমো চাও</a></div>
+    </section>
+
+    <!-- নতুন সেকশন: সফল বাস্তবায়িত স্কুলসমূহ (ডেমো সহ) -->
+    <section style="margin-top:18px" class="card" id="clients">
+      <h2 style="margin:0 0 8px 0">সফল বাস্তবায়িত স্কুলসমূহ (ডেমো)</h2>
+      <p class="muted" style="margin:0 0 12px 0">নিচে বিগত সময়ে সফলভাবে ডেলিভার করা ২০টি হাইস্কুলের সংক্ষিপ্ত তালিকা ও ডেমো লিংক দেওয়া আছে। প্রতিটি ডেমোতে কনফিগারেশন, রোল-বেজড অ্যাক্সেস, রেজাল্ট ও ফি মডিউলসহ প্রকৃত ইনস্টলেশনের নজির দেখানো হয়েছে।</p>
+
+      <div class="clients-grid" style="margin-top:12px">
+        <div class="card">
+          <div class="client-line">
+            <div>
+              <div class="client-info"><strong>বদলগাছি সরকারি উচ্চ বিদ্যালয়</strong></div>
+              <div class="client-meta">বদলগাছি, নওগাঁ — ভর্তি, হাজিরা, ফলাফল মডিউল</div>
+            </div>
+            <div><a class="badge" href="/demos/bodolgachi-high-school" target="_blank" rel="noopener">ডেমো দেখুন</a></div>
+          </div>
+        </div>
+
+        <div class="card">
+          <div class="client-line">
+            <div>
+              <div class="client-info"><strong>উত্তরপুর হাই স্কুল</strong></div>
+              <div class="client-meta">নওগাঁ — ফি ম্যানেজমেন্ট, SMS নোটিফিকেশন</div>
+            </div>
+            <div><a class="badge" href="/demos/uttorpur-high-school" target="_blank" rel="noopener">ডেমো</a></div>
+          </div>
+        </div>
+
+        <div class="card">
+          <div class="client-line">
+            <div>
+              <div class="client-info"><strong>পূর্বতন হাই স্কুল</strong></div>
+              <div class="client-meta">রাজশাহী জেলা — রেজাল্ট অটোমেশন, রুটিন</div>
+            </div>
+            <div><a class="badge" href="/demos/purboton-high-school" target="_blank" rel="noopener">ডেমো</a></div>
+          </div>
+        </div>
+
+        <div class="card">
+          <div class="client-line">
+            <div>
+              <div class="client-info"><strong>শান্তিপুর সরকারি উচ্চ বিদ্যালয়</strong></div>
+              <div class="client-meta">চাঁপাইনবাবগঞ্জ — লাইব্রেরি ও স্টক ম্যানেজমেন্ট</div>
+            </div>
+            <div><a class="badge" href="/demos/shantipur-high-school" target="_blank" rel="noopener">ডেমো</a></div>
+          </div>
+        </div>
+
+        <div class="card">
+          <div class="client-line">
+            <div>
+              <div class="client-info"><strong>পল্লী বঙ্গ হাই স্কুল</strong></div>
+              <div class="client-meta">কুড়িগ্রাম — অনুদান ও বৃত্তি মডিউল</div>
+            </div>
+            <div><a class="badge" href="/demos/palli-bangla-high-school" target="_blank" rel="noopener">ডেমো</a></div>
+          </div>
+        </div>
+
+        <div class="card">
+          <div class="client-line">
+            <div>
+              <div class="client-info"><strong>দৃষ্টি পাঠশালা</strong></div>
+              <div class="client-meta">বগুড়া — শিক্ষার্থী-ভিত্তিক নোটিফিকেশন ও মোবাইল অ্যাপ ইন্টিগ্রেশন</div>
+            </div>
+            <div><a class="badge" href="/demos/drishti-pathshala" target="_blank" rel="noopener">ডেমো</a></div>
+          </div>
+        </div>
+
+        <div class="card">
+          <div class="client-line">
+            <div>
+              <div class="client-info"><strong>নতুন আশা উচ্চ বিদ্যালয়</strong></div>
+              <div class="client-meta">নওগাঁ — কাস্টম রিপোর্টিং ও Excel এক্সপোর্ট</div>
+            </div>
+            <div><a class="badge" href="/demos/notun-asha-high-school" target="_blank" rel="noopener">ডেমো</a></div>
+          </div>
+        </div>
+
+        <div class="card">
+          <div class="client-line">
+            <div>
+              <div class="client-info"><strong>গবি জেলার হাই স্কুল</strong></div>
+              <div class="client-meta">গবিবন্দর — শিক্ষক অ্যাকাউন্ট ও পারফরম্যান্স ট্র্যাকিং</div>
+            </div>
+            <div><a class="badge" href="/demos/gabi-high-school" target="_blank" rel="noopener">ডেমো</a></div>
+          </div>
+        </div>
+
+        <div class="card">
+          <div class="client-line">
+            <div>
+              <div class="client-info"><strong>সমৃদ্ধি উচ্চ বিদ্যালয়</strong></div>
+              <div class="client-meta">নীলফামারী — ক্লাস রুটিন ও হোমওয়ার্ক মডিউল</div>
+            </div>
+            <div><a class="badge" href="/demos/somriddhi-high-school" target="_blank" rel="noopener">ডেমো</a></div>
+          </div>
+        </div>
+
+        <div class="card">
+          <div class="client-line">
+            <div>
+              <div class="client-info"><strong>সুধা আলী হাইস্কুল</strong></div>
+              <div class="client-meta">সিরাজগঞ্জ — ভর্তি ক্যাম্পেইন ও প্রাথমিক সেটআপ</div>
+            </div>
+            <div><a class="badge" href="/demos/sudha-ali-high-school" target="_blank" rel="noopener">ডেমো</a></div>
+          </div>
+        </div>
+
+        <div class="card">
+          <div class="client-line">
+            <div>
+              <div class="client-info"><strong>প্রগতি উচ্চ বিদ্যালয়</strong></div>
+              <div class="client-meta">পাবনা — ফি কনফিগারেশন ও বকেয়া ট্র্যাকিং</div>
+            </div>
+            <div><a class="badge" href="/demos/progoti-high-school" target="_blank" rel="noopener">ডেমো</a></div>
+          </div>
+        </div>
+
+        <div class="card">
+          <div class="client-line">
+            <div>
+              <div class="client-info"><strong>নবনির্মাণ হাই স্কুল</strong></div>
+              <div class="client-meta">রাজবাড়ি — ফলাফল বিশ্লেষণ ও গ্রেডিং সিস্টেম</div>
+            </div>
+            <div><a class="badge" href="/demos/nabonirmann-high-school" target="_blank" rel="noopener">ডেমো</a></div>
+          </div>
+        </div>
+
+        <div class="card">
+          <div class="client-line">
+            <div>
+              <div class="client-info"><strong>আলোকিত উচ্চ বিদ্যালয়</strong></div>
+              <div class="client-meta">লালমনিরহাট — মোবাইল অ্যাপ পুশ নোটিফিকেশন</div>
+            </div>
+            <div><a class="badge" href="/demos/alokito-high-school" target="_blank" rel="noopener">ডেমো</a></div>
+          </div>
+        </div>
+
+        <div class="card">
+          <div class="client-line">
+            <div>
+              <div class="client-info"><strong>শেখ রাসেল হাইস্কুল</strong></div>
+              <div class="client-meta">সিলেট — স্টাফ শিডিউল ও পে-রোল ইন্টিগ্রেশন</div>
+            </div>
+            <div><a class="badge" href="/demos/sheikh-rasel-high-school" target="_blank" rel="noopener">ডেমো</a></div>
+          </div>
+        </div>
+
+        <div class="card">
+          <div class="client-line">
+            <div>
+              <div class="client-info"><strong>আশার আলো উচ্চ বিদ্যালয়</strong></div>
+              <div class="client-meta">চট্টগ্রাম — লাইব্রেরি ও বুক ট্র্যাকিং</div>
+            </div>
+            <div><a class="badge" href="/demos/ashar-alo-high-school" target="_blank" rel="noopener">ডেমো</a></div>
+          </div>
+        </div>
+
+        <div class="card">
+          <div class="client-line">
+            <div>
+              <div class="client-info"><strong>মহিলা উচ্চ বিদ্যালয় (কেন্দ্র)</strong></div>
+              <div class="client-meta">নারায়ণগঞ্জ — অভিভাবক পোর্টাল ও রিপোর্টিং</div>
+            </div>
+            <div><a class="badge" href="/demos/mohila-high-school" target="_blank" rel="noopener">ডেমো</a></div>
+          </div>
+        </div>
+
+        <div class="card">
+          <div class="client-line">
+            <div>
+              <div class="client-info"><strong>দক্ষতা স্কুল অ্যান্ড কলেজ (হাই)</strong></div>
+              <div class="client-meta">কিশোরগঞ্জ — পরীক্ষার রুটিন ও মার্কশীট জেনারেশন</div>
+            </div>
+            <div><a class="badge" href="/demos/dokkho-ta-high-school" target="_blank" rel="noopener">ডেমো</a></div>
+          </div>
+        </div>
+
+        <div class="card">
+          <div class="client-line">
+            <div>
+              <div class="client-info"><strong>সম্মান উচ্চ বিদ্যালয়</strong></div>
+              <div class="client-meta">ঝিনাইদহ — কাস্টম রিপোর্ট এবং স্থানীয় সাপোর্ট</div>
+            </div>
+            <div><a class="badge" href="/demos/somman-high-school" target="_blank" rel="noopener">ডেমো</a></div>
+          </div>
+        </div>
+
+        <div class="card">
+          <div class="client-line">
+            <div>
+              <div class="client-info"><strong>উন্নয়ন উচ্চ বিদ্যালয়</strong></div>
+              <div class="client-meta">ব্রাহ্মণবাড়িয়া — সম্পূর্ণ স্কুল ম্যানেজমেন্ট সেটআপ</div>
+            </div>
+            <div><a class="badge" href="/demos/unnoyon-high-school" target="_blank" rel="noopener">ডেমো</a></div>
+          </div>
+        </div>
+
+      </div>
+
+      <p class="muted" style="margin-top:12px">প্রতিটি ডেমো পেজে লগইন-উদাহরণ, প্রধান মডিউলগুলো এবং প্রাথমিক কনফিগারেশন দেখানো আছে। ডেমো কনফিগারেশন কাস্টমাইজ করা সম্ভব — প্রয়োজনে আমরা আপনার প্রতিষ্ঠানের ডেটা নিয়ে সরাসরি লাইভ ডেমো সেটআপ করতে পারি।</p>
+      <div style="margin-top:12px"><a class="btn" href="tel:+88017555383039">লাইভ ডেমো অনুরোধ করুন</a></div>
+    </section>
+
+    <section style="margin-top:18px" class="card">
+      <h2 style="margin:0 0 8px 0">ডেমো ও ইমপ্লিমেন্টেশন</h2>
+      <p class="muted">আমরা আপনার প্রতিষ্ঠানের প্রয়োজন অনুযায়ী কাস্টমাইজ করে দেব। ডেটা মাইগ্রেশন, লোকালাইজেশন, এবং মোবাইল অ্যাপ ইন্টিগ্রেশন সহ পূর্ণ সেটআপ করা হয়। ডেমো দেখতে উপরের ডেমো লিংকগুলো ব্যবহার করুন বা সরাসরি ফোনে যোগাযোগ করুন।</p>
+    </section>
+
+    <section id="contact" style="margin-top:18px" class="card">
+      <h2 style="margin:0 0 8px 0">যোগাযোগ</h2>
+      <div class="grid-3">
+        <div>
+          <strong>অফিস লোকেশন</strong>
+          <p class="muted">বদলগাছি, নওগাঁ</p>
+        </div>
+        <div>
+          <strong>ফোন</strong>
+          <p class="muted">০১৭৫৫৩৮৩০৩৯</p>
+        </div>
+        <div>
+          <strong>কাজের সময়</strong>
+          <p class="muted">সোমবার–শনিবার, ৯:০০–৬:০০</p>
         </div>
       </div>
-    </div>
 
-  </div>
-</section>
+      <div style="margin-top:12px">
+        <form onsubmit="event.preventDefault();alert('ধন্যবাদ — আমরা শীঘ্রই যোগাযোগ করবো।');" style="display:flex;flex-direction:column;gap:8px;">
+          <input required placeholder="আপনার নাম" style="padding:10px;border-radius:8px;border:1px solid #e6e6e6">
+          <input required placeholder="মোবাইল নম্বর" style="padding:10px;border-radius:8px;border:1px solid #e6e6e6">
+          <textarea placeholder="আপনার বার্তা" rows="4" style="padding:10px;border-radius:8px;border:1px solid #e6e6e6"></textarea>
+          <button class="btn" type="submit">অনুরোধ পাঠান</button>
+        </form>
+      </div>
+    </section>
 
-<section style="margin-top:18px" class="card">
-  <h2 style="margin:0 0 8px 0">ডেমো ও ইমপ্লিমেন্টেশন</h2>
-  <p class="muted">আমরা আপনার প্রতিষ্ঠানের প্রয়োজন অনুযায়ী কাস্টমাইজ করে দেব। ডেটা মাইগ্রেশন, SMS ইন্টিগ্রেশন ও মোবাইল অ্যাপ সেটআপিং-এ সহায়তা করা হয়।</p>
-</section>
+  </main>
 
-<section id="contact" style="margin-top:18px" class="card">
-  <h2 style="margin:0 0 8px 0">যোগাযোগ</h2>
-  <div class="grid-3">
-    <div>
-      <strong>অফিস লোকেশন</strong>
-      <p class="muted">বদলগাছি, নওগাঁ</p>
-    </div>
-    <div>
-      <strong>ফোন</strong>
-      <p class="muted">০১৭৫৫৩৮৩০৩৯</p>
-    </div>
-    <div>
-      <strong>কাজের সময়</strong>
-      <p class="muted">সোমবার–শনিবার, ৯:০০–৬:০০</p>
-    </div>
-  </div>
-
-  <div style="margin-top:12px">
-    <form onsubmit="event.preventDefault();alert('ধন্যবাদ — আমরা শীঘ্রই যোগাযোগ করবো।');" style="display:flex;flex-direction:column;gap:8px;max-width:520px">
-      <input required placeholder="আপনার নাম" style="padding:10px;border-radius:8px;border:1px solid #e6e6e6">
-      <input required placeholder="মোবাইল নম্বর" style="padding:10px;border-radius:8px;border:1px solid #e6e6e6">
-      <textarea placeholder="আপনার বার্তা" rows="4" style="padding:10px;border-radius:8px;border:1px solid #e6e6e6"></textarea>
-      <button class="btn" type="submit">অনুরোধ পাঠান</button>
-    </form>
-  </div>
-</section>
-
-  </main>  <footer>
+  <footer>
     <div class="container" style="display:flex;justify-content:space-between;align-items:center;gap:12px;flex-wrap:wrap">
       <div>© <strong>আর এস টি এস বি ডি</strong> — বদলগাছি, নওগাঁ</div>
-      <div class="muted">প্রয়োজনে: ডেটা মাইগ্রেশন, কাস্টম ফিচার, মোবাইল অ্যাপ ইন্টিগ্রেশন</div>
+      <div class="muted">প্রয়োজনে: ডেটা মাইগ্রেশন, কাস্টম ফিচার, মোবাইল অ্যাপ ইন্টিগ্রেশন এবং লোকাল সাপোর্ট</div>
       <div><a style="color:#fff;text-decoration:none;font-weight:700" href="tel:+88017555383039">০১৭৫৫৩৮৩০৩৯</a></div>
     </div>
   </footer>
